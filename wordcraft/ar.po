@@ -998,7 +998,7 @@ msgid "Canada"
 msgstr "كندا"
 
 msgid "Canvas Member"
-msgstr "عضو اللوحة"
+msgstr "عنصر اللوحة"
 
 msgid "Capitalize Each Word"
 msgstr "تكبير أول حرف من كل كلمة"
